@@ -217,6 +217,12 @@ The Gradio application allows users to:
 - Display confidence score.
 - Display probability distribution across all classes.
 
+
+
+
+
+<img width="1695" height="891" alt="image" src="https://github.com/user-attachments/assets/982e7d6d-b2d9-4278-ae6a-65422a05cbd3" />
+
 ---
 
 ##  Future Improvements
