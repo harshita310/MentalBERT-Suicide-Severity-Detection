@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Virtual Environment
+venv/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.log
+#h
+saved_model/model.safetensors
+

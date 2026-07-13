@@ -1,0 +1,16 @@
+{
+    "label_to_id": {
+        "Attempt": 0,
+        "Behavior": 1,
+        "Ideation": 2,
+        "Indicator": 3,
+        "Supportive": 4
+    },
+    "id_to_label": {
+        "0": "Attempt",
+        "1": "Behavior",
+        "2": "Ideation",
+        "3": "Indicator",
+        "4": "Supportive"
+    }
+}
